@@ -1,0 +1,453 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=27mm,top=25mm,bottom=27mm,headheight=15pt,headsep=6mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[sc]{mathpazo}
+\usepackage{amsmath,amssymb,amsthm,microtype,graphicx,xcolor,booktabs,fancyhdr}
+\usepackage[unicode=true,colorlinks=true,bookmarksopen=true]{hyperref}
+\definecolor{charcoal}{HTML}{242424}
+\definecolor{slate}{HTML}{494949}
+\hypersetup{linkcolor=charcoal,citecolor=charcoal,urlcolor=charcoal,
+pdfauthor={Mack Grenfell},pdfsubject={AI-assisted research and writing with OpenAI Codex.},
+pdftitle={Cubic hypohamiltonian graphs of prescribed girth}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\itshape\color{slate}Cubic hypohamiltonian graphs of prescribed girth}
+\fancyhead[R]{\small\color{slate}\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\fancypagestyle{first}{\fancyhf{}\fancyfoot[C]{\small\thepage}}
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{\z@}{-2.8ex plus -1ex minus -.2ex}
+{1.4ex plus .2ex}{\normalfont\Large\bfseries\color{charcoal}}}
+\makeatother
+\renewcommand{\ttdefault}{lmtt}
+\setlength{\parindent}{1.2em}
+\setlength{\emergencystretch}{1.6em}
+\widowpenalty=8000\clubpenalty=8000\raggedbottom
+\linespread{1.05}
+\newtheoremstyle{paper}{8pt}{8pt}{\itshape}{}{\color{charcoal}\bfseries}{.}{.5em}{}
+\theoremstyle{paper}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{prop}[theorem]{Proposition}
+\newcommand{\xor}{\mathbin{\oplus}}
+\begin{document}
+\thispagestyle{first}
+\begingroup\setlength{\parindent}{0pt}
+{\fontsize{23}{27}\selectfont\bfseries Cubic hypohamiltonian graphs\\of prescribed girth\par}
+\vspace{7pt}
+{\large Mack Grenfell\hfill{\normalsize 19 December 2026}\par}
+\endgroup\vspace{10pt}
+\noindent A graph is \emph{hypohamiltonian} if it has no Hamiltonian cycle but deleting
+any one vertex leaves a Hamiltonian graph. We prove the following.
+\begin{theorem}\label{main}
+For every even integer $n\ge2^{64}$ and every integer
+\[
+       4\le g\le\log_2 n-\log_2\log_2 n-24
+\]
+there is a simple cubic hypohamiltonian graph on $n$ vertices of girth exactly $g$.
+\end{theorem}
+\begin{theorem}\label{small}
+There is a simple cubic hypohamiltonian graph of girth eight on every even number of vertices from $124$ onwards.
+\end{theorem}
+\noindent The cubic case is left open in \cite[pp.~22--23]{grenfell}.
+The earlier examples of M\'a\v cajov\'a and \v Skoviera \cite{ms} have girth seven
+and cyclic connectivity six. Our construction has cyclic edge cuts of size
+four and leaves the cyclic connectivity seven question open.
+The lower bound in \cite[Table~1]{gz} puts the minimum order at girth
+eight between $50$ and $124$. The upper bound is sharp
+within the construction below.
+
+Our obstruction uses only the numbers of edges used on the two sides
+of each bipartite piece. After a deletion those numbers change in one
+place, permitting a connected selection. The main difficulty for large
+girth is making the required spanning paths coexist in a cubic piece.
+We do this by routing at most four paths through a ring of cycles.
+
+\section{Four bipartite pieces}
+A \emph{piece} is a simple bipartite graph with equal colour classes.
+Two vertices in each class, called ports, have degree two. All other
+vertices have degree three. Colours are bits. We call a piece \emph{flexible} if
+\begin{enumerate}
+\setlength{\itemsep}{0pt}
+\item any two opposite-colour ports are joined by a spanning path,
+\item at least two different pairings of the four ports can be realised by
+two disjoint paths together spanning the piece, and
+\item after any vertex deletion the two ports of the other colour are
+joined by a spanning path of what remains.
+\end{enumerate}
+
+\noindent\includegraphics[width=\linewidth]{wiring.pdf}
+\par\smallskip
+{\small\noindent\textbf{Figure 1.} Attach each labelled end to a distinct port of
+the indicated piece and colour. Column zero is on the left in each half. The two appearances of $B_0$ in each half
+go to the same piece, as do those of $B_1$. Each $D_h$ stays in its half.
+The twelve dark vertices are single vertices.\par}
+
+\newpage
+\noindent Use four disjoint flexible pieces $D_0,D_1,B_0,B_1$ and the two trees
+in Figure~1. In half $h$ the two centres are adjacent. Centre $r$ has
+leaves $(r,0),(r,1)$. Join leaf $(r,c)$ to $D_h$ at colour $r\xor c$
+and to $B_c$ at colour $r\xor hc$. Here $\xor$ is addition modulo two.
+Each piece sees each colour twice. The attachment order within colours
+is arbitrary. The resulting graph is simple and cubic.
+
+\begin{lemma}\label{assembly}
+The resulting graph is hypohamiltonian. Its non-Hamiltonicity holds
+for arbitrary pieces, without flexibility.
+\end{lemma}
+\begin{proof}
+A spanning cycle uses equally many external edges at each colour of
+a piece, by summing degrees on its two sides. It must therefore use
+one or two at each colour. Contract the pieces and retain only the
+selected external and tree edges. This must give a connected graph.
+
+Call a selected edge from a leaf to a $B$-piece an exit. Each half has
+two or four exits by parity and connectedness. If the centre edge is
+selected, exactly one leaf per row omits its edge to the centre and
+must use both remaining edges. With two exits these are the exiting
+leaves. With four exits these two leaves are precisely those using $D_h$.
+They must then have opposite $D_h$ colours, hence the same column.
+The centres join the other two leaves, also in one column.
+
+If the centre edge is absent, each leaf uses its centre and either
+$D_h$ or its exit. Four exits would isolate $D_h$. Two exits in one row
+would isolate the other row with $D_h$. We have proved that two exits
+are in opposite rows, while four never allow passage from $B_0$ to $B_1$
+within that half. Thus one half must have one exit in each column.
+Even degrees at the $B$-pieces force the same in the other half.
+The two exits in half zero have different colours, those in half one
+have equal colours. This contradicts balance in both columns.
+
+\smallskip
+For deletions it suffices to give a connected selection with degree two
+at each surviving tree vertex, equal counts (one or two) at the two colours of each
+intact piece, and exactly two edges, both of the opposite colour, in a damaged
+piece. Indeed, fill in allowed paths at each piece. If the resulting
+circuits are separate, two meet at a contracted four-edge piece by
+connectedness. Changing the pairing there to any other allowed one
+joins them. Repeat until only one circuit remains.
+
+We use two selections in an intact half.
+\emph{Two exits} may be any opposite-row pair in different columns.
+Use the centre edge, omit the centre links to the exiting leaves and
+use all four $D_h$ edges. \emph{Four exits} use the centre edge and
+route one column through the centres and the other through $D_h$.
+The first selection connects the columns after contraction. The second
+joins the two exits in each column separately.
+
+\emph{A deletion in $B_c$.}
+In each half take two exits, choosing the row in column $c$ to give
+the required opposite colour there. The other column receives different
+colours because the row changes within each half and exactly one
+column reverses its colour rule between halves.
+
+\emph{A deletion in $D_h$.}
+Use four exits in that half. Route the diagonal of the required colour
+through $D_h$ and the other diagonal through the centres, using their
+common edge. Both routes join the columns. Use the intact four-exit
+selection in the other half. Each $B$-piece sees all four edges.
+
+\emph{A centre or leaf deletion.}
+Choose two exits in different columns of the same row in the damaged
+half. In the other half the two complementary colours at the $B$-pieces
+specify opposite rows, so the intact two-exit selection works.
+For a deleted centre use the exits in its row, both centre links in
+the other row, and all four $D_h$ edges. For a deleted leaf $(r,c)$
+use both exits in row $1-r$. Keep the centre edge, the centre link
+to $(r,1-c)$ and that to $(1-r,c)$. The two leaves of column $1-c$
+use $D_h$, at opposite colours. These choices are connected after
+contraction in every case.
+\end{proof}
+
+\section{A finite witness}
+Use the incidence graph of the fifteen pairs of a six-element set and
+its fifteen partitions into three pairs. Incidence means membership.
+Delete the point $\{0,1\}$ and the partition $01|23|45$. This gives a
+piece $P$ on $28$ vertices. Two points determine at most one partition.
+Three pairwise collinear distinct points are disjoint pairs in a common
+partition. Thus there are no $4$- or $6$-cycles. The four ports have
+pairwise distances at least five, since a path can be closed through
+the removed point, partition or both using at most three further edges.
+
+Flexibility is a small finite check. The file \texttt{core/piece.py}
+constructs the incidence graph and checks four spanning paths, three
+pairings and all $28$ deletion paths from explicit lists. It checks adjacency, endpoints, coverage and a surviving $8$-cycle.
+Four copies yield $12+4\cdot28=124$ vertices. The trees outside the
+pieces are acyclic. Two or more visits require at least two internal port paths.
+One visit requires at least five internal and four outside edges. The
+edge list has the $8$-cycle
+\[
+           28,\ 25,\ 31,\ 13,\ 32,\ 18,\ 29,\ 12,\ 28 .
+\]
+
+\begin{proof}[Proof of Theorem~\ref{small}]
+The catalogue \texttt{search/bags.json} contains four flexible pieces
+of orders $28,30,32,34$, each of girth eight. The test
+\texttt{search/check\_bags.py} checks all $152$ covers, including
+all three pairings in each piece, and the port distances. Label the ports $a_0,a_1$ of colour zero and $b_0,b_1$ of
+colour one. The minimum port distance is five except at order $30$, where
+the same-colour distances are four and $d(a_i,b_j)$ is seven for $i=j$
+and three otherwise. At $D_h$ attach $a_i,b_i$ to row $i$ in the order
+required by the colours. A cycle with at least two visits to pieces uses at least
+six internal edges and four attachment edges. With one visit, the only
+outside path of length less than five joins ports at leaves of the same
+centre, where the internal distance is at least five. This gives every
+even order from $124$ through $148$.
+
+To add $26$ vertices, remove the ends $u,v$ of an edge between
+nonports of one piece. Insert the $28$-vertex catalogue piece $W$,
+attaching the two loose edges from each end to ports of its colour.
+All old covers lift with their endpoint pairings unchanged. If $uv$
+was used, replace it and its ends by a spanning path. Otherwise use
+the verified same-colour pairing in $W$ to connect the two neighbours
+of each end. This includes deletions outside $W$. If a neighbour is
+deleted, the old cover necessarily uses $uv$. For a deletion inside
+$W$ start with the old cover deleting the endpoint of that colour.
+Replace the remaining endpoint by the path in the damaged $W$.
+
+A passage through $W$ between two old neighbours takes at least
+$1+5+1=7$ edges, replacing a walk of length at most three via $u,v$.
+Thus distances between old ports cannot decrease. The four neighbours
+are distinct, so a cycle visiting $W$ once needs at least one more edge.
+Two visits already exceed eight. Inside $W$ an octagon survives and
+another edge between nonports is available.
+\end{proof}
+
+\paragraph{A limit of this construction.}
+A piece of girth at least eight needs at least $28$ vertices. If there
+are $m$ vertices per colour, count paths of length three starting in
+colour zero by their middle edge. Writing $e$ for the number of edges
+between ports gives
+\[
+ 12m-24+e=\sum_{uv\in E}(\deg u-1)(\deg v-1)\le m^2-3m+2 .
+\]
+The endpoints are nonadjacent, and two such paths with the same ends
+would give a cycle of length at most six. Hence $(m-13)(m-2)\ge e$.
+For $m=2$ we get a square. At $m=13$ equality would force each port to
+see all $13$ opposite vertices within three steps, but it sees at most
+$2+8=10$. Thus $124$ is minimal within this assembly.
+
+\section{Rings of even cycles}
+For high girth we need pieces with large port distances and a choice
+of orders. Use $t$ disjoint layers. Each is a $2m$-cycle in the order
+$L_i,R_i,L_{i+1},R_{i+1},\ldots$ with indices modulo $m\ge5$. A link
+matches all $L$ vertices to all $R$ vertices of the next layer, including
+the last-to-first link. The resulting ring $Q$ is cubic and bipartite.
+
+For $1\le k\le4$ a layer can carry $k$ disjoint paths from $k$ specified incoming
+$R$ vertices to outgoing $L$ vertices, together covering the layer.
+Cut all $R_iL_i$ at the chosen indices, or all $R_iL_{i+1}$ there.
+These \emph{uniform cuts} preserve the set of indices or shift it by one.
+A path need not end at the index of its own cut. A strip of consecutive
+layers is \emph{universal} if for $k=1,2,3$ it can take any ordered
+$k$ distinct inputs to any ordered $k$ distinct outputs in the specified
+order using uniform cuts and links. Boundary matchings merely relabel
+positions. Adding layers at either end preserves universality, since
+each cut rule acts bijectively on ordered inputs.
+
+\begin{lemma}\label{ring}
+If $Q$ contains three disjoint universal strips, removing $x=R_0$ and
+$y=L_0$ from any one layer gives a flexible piece.
+\end{lemma}
+\begin{proof}
+The other two neighbours of each root are the ports.
+The complementary strip around the ring is universal. To realise any
+choice of one other edge at each root in a spanning cycle through $xy$,
+cut the unwanted layer edges incident with the roots other than $xy$.
+If both other layer edges are wanted, cut $R_2L_2$ instead. This cuts
+one or two edges of the cycle, all of the same orientation when two
+are cut. Close the resulting paths into one circuit using the strip.
+Removing $x,y$ gives the four desired spanning paths.
+
+For a same-colour pairing cut $xy$ and $R_2L_2$ and close the two paths
+\emph{separately} through the strip. Each root now lies on its own
+circuit. Removing the roots gives two paths. For a second pairing take
+the path left in the root layer and one spanning path in the complementary
+strip between the two remote ports.
+
+It remains to find a Hamiltonian cycle of $Q$ after deleting any
+$R_i$ and $L_j$. This suffices since for a deletion within the piece we
+can first delete that vertex and the opposite-colour root in $Q$.
+The remaining root has degree two. Removing it from the cycle supplies
+the required path. If both holes are in the same layer, what remains
+there is one or two paths with opposite-colour ends. The complementary
+strip closes them into one cycle.
+
+For different layers, let $U$ be the intervening strip going forward
+from the missing $R_i$ to the missing $L_j$, and $V$ the reverse part
+of the ring, still going forward. The two damaged layers are excluded.
+An empty strip represents one link. At least one strip contains an
+intact universal strip.
+
+\paragraph{When $U$ is universal.}
+Use one path on $V$ with fixed uniform cuts. This gives a bijection
+from a starting $L_q$ to the finishing $R_p$. Choose
+$q\notin\{j-1,j\}$ with $p\notin\{i,i+1\}$, excluding at most four
+choices. In the layer missing $R_i$ cut $L_pR_p$, giving paths with
+ends $(L_{i+1},L_p)$ and $(R_p,L_i)$. In the layer missing $L_j$
+cut $R_qL_q$, giving $(R_j,L_q)$ and $(R_q,R_{j-1})$.
+The path through $V$ thus completes a connection from $L_i$ to $R_j$. Route $U$ from
+$(L_i,L_{i+1},L_p)$ to $(R_q,R_j,R_{j-1})$ in that order. The result
+is one circuit.
+
+\paragraph{When $V$ is universal.}
+Use four paths through $U$ with fixed uniform cuts of the first kind.
+The index map $\sigma$ of the links carries the input \emph{set} to the
+output set. Start with four indices containing
+\[
+            \{i,i+1\}\cup\sigma^{-1}\{j-1,j\}.
+\]
+In the layer missing $R_i$ write $L_p,L_q$ for the extra two selected
+positions in order from $L_{i+1}$ to $L_i$. Cutting $L_pR_p,L_qR_q$
+pairs $L_{i+1}$ with $L_p$. Cutting $R_{p-1}L_p,R_{q-1}L_q$ instead
+pairs $L_q$ with $L_i$. Each choice leaves two paths from the other
+selected positions to two inputs from $V$.
+
+At the far end write $R_r,R_s$ for the extra two positions in order
+from $R_j$ to $R_{j-1}$. Cut $R_rL_{r+1},R_sL_{s+1}$. This pairs
+$R_j$ with $R_r$ and leaves two paths to $V$. Of the two starting pairs,
+choose one whose image under the \emph{actual path bijection} through
+$U$ differs from this far pair. A closed component would require equality
+of the two pairs, so there are just two paths with four ends at $V$.
+If both paths go through, use the pairing through $V$ that joins them.
+If each has both ends on one side, either pairing works.
+\end{proof}
+
+\input{mixing}
+
+\section{Prescribing girth and order}
+\begin{proof}[Proof of Theorem~\ref{main}]
+Choose four rings as above with possibly different widths $m$ and
+lengths $t$. Only $D_0$ will have prescribed edges. The other rings
+are ordinary. In an ordinary ring of girth at least $g$ any two ports
+after root removal are at distance at least $g-3$, by closing a
+path through the roots. Suppose every piece has girth at least $g$
+and distinct ports within it are at distance at least $g-4$.
+A cycle using attachment edges makes $j\ge1$ visits to pieces, each
+a path between two ports. For $j=1$ the outside path must join distinct
+leaves of one tree, so it has at least four edges including the attachments.
+For $j\ge2$ successive visits can share a leaf, but the cycle still uses
+$2j$ attachment edges. Its length is at least
+$j(g-4)+2j\ge 2g-4\ge g$. The remaining tree edges alone form a forest.
+It remains to meet these conditions and produce a cycle of length $g$.
+
+\paragraph{Even $g\ge6$.}
+Before constructing the strips, prescribe two matching edges from
+$L_0,L_1$ in one spare layer to $R_0,R_{(g-4)/2}$ in the next.
+The short arcs and the two edges make a cycle of length $g$. All other
+cycles at this stage are longer. Put the root edge in a third layer,
+so this cycle survives.
+
+\paragraph{Odd $g\ge7$.}
+In $D_0$ prescribe those edges with $g-1$ in place of $g$, keeping
+the construction threshold at $g$. The only short cycle uses the arc
+$L_0R_0L_1$. Choose $R_0,L_0$ in that layer as the roots. Removing them
+breaks the short cycle, leaving a path of length $g-4$ from $L_1$
+in the root layer to $R_0$ in the next. Attach these opposite-colour
+ports to the two leaves of one row.
+The four-edge return through their centre gives length $g$. No port
+distance can be smaller than $g-4$, since the original ring had girth
+$g-1$.
+
+\paragraph{The small girths.}
+For $g=4,5$ start with ordinary rings of girth at least eight.
+In $D_0$ take opposite ports $u,v$ of colours zero and one. Write
+$w,z$ for the other ports of colours zero and one. Add an edge $xy$
+with $x$ of colour zero, $y$ of colour one and add $xv,yu$. The new
+ports are $x,y,w,z$. This operation preserves flexibility. For a path
+from $x$ to $y$ use an old spanning path from $v$ to $u$. For $x$ to
+$z$ start $xyu$, and for $y$ to $w$ start $yxv$. For $w$ to $z$ take
+an old cover separating $u,v$ and join it through $uyxv$. Such a cover
+exists since only one pairing joins $u$ to $v$. The edge
+$xy$ and an old $w,z$ path give one pairing. Extending a cover separating
+$u,v$ to $x,y$ gives another. Deleting $x$ or $y$ needs just one old
+spanning path. For an old deletion of colour zero prepend $yxv$ to the
+old path from $v$ to $z$, identifying the common end. Colour one is
+symmetric.
+
+One such addition with $x,y$ attached in the same row creates a
+$5$-cycle. Inside the piece any new cycle uses $uyxv$ and a path of
+length at least five. A second addition at the new pair creates a
+$4$-cycle. In both cases every port distance is at least one,
+as required. Bipartiteness excludes internal triangles.
+
+\paragraph{All even orders.}
+Set $L=\log_2 n$, $T=\lceil200L\rceil$, $M=1024\cdot 2^{\max(g,8)}$.
+Use lengths $T,T,T,T+1$ and initial widths $M$. The minimum width is
+sufficient and each length suffices even for widths increased up to
+$n$, since $3(1+\lceil60\ln n\rceil)+3\le T$ for $L\ge64$.
+With $r=0,1,2$ the number of added pairs, the total order is
+\[
+                4+2r+2\sum_{j=1}^4 m_jt_j .
+\]
+For $L\ge64$ we have $8\le L-\log_2 L-24$, so the stated bound gives
+$M\le n/(16384L)$. As $T\le201L$ and $2^L/L^2$ is increasing for $L\ge64$,
+\[
+   R=n/2-2-r-M(4T+1)\ \ge\ n/3\ >\ T^2.
+\]
+Choose $0\le b<T$ congruent to $R$ modulo $T$. Then
+$R=aT+b(T+1)$ with $a\ge0$. Increase one width at length $T$
+by $a$ and the last width by $b$. Both stay below $n$.
+Lemma~\ref{assembly} and Lemma~\ref{ring} finish the proof.
+\end{proof}
+
+\newpage
+\section{Verification and provenance}
+We found Figure~1 by contracting a matching in Thomassen's
+$24$-vertex graph \cite{thomassen,hog} and simplifying two squares.
+The catalogue comes from the cubic lists in \cite{hog} and the incidence
+graph of Section~2. Its verification does not rely on completeness of
+the lists.
+
+\paragraph{Checking the example.}
+The independent verifier checks \texttt{search/q124.edges}, all cycles
+in \texttt{q124.cycles} (row $v$ omits $v$, counting from zero), and
+girth by shortest paths with one edge suppressed. For a second check
+of the obstruction, split each contracted piece into its two colours
+joined by an extra edge. The result is cubic on $20$ vertices.
+A spanning cycle would induce a $2$-factor by taking the extra edge
+exactly when one exit per colour was used. Merging the split pairs
+must connect that factor. The verifier enumerates the $36$ perfect
+matchings and checks that every complementary factor stays disconnected
+after merging.
+
+\paragraph{Formal scope.}
+In Lean 4.24, \texttt{Eight.hypohamiltonian124} proves the finite result
+in a list model. It uses the same definition of a cycle before and after
+deletion, namely a closed permutation of the relevant vertices.
+It verifies simplicity and degrees, exhibits an octagon and excludes
+all shorter nonbacktracking returns. The neighbour lists and edge list
+are proved to agree. Any spanning cycle would select a connected
+spanning degree-two edge subset, which the projection proof excludes.
+
+For Theorem~\ref{main}, \texttt{Cubic.route} proves simultaneous routing
+for abstract states assuming the matching family is nonempty, the
+distant switches are legal in the stated count, and the two cut actions
+and reachable sets have the stated properties.
+\texttt{CubicOrders.parameters} checks the width, length and order
+calculation. Two further checks cover the twenty contracted deletion
+cases in Lemma~\ref{assembly} and the four-path pairing choices in
+Lemma~\ref{ring}. The application to the graph, including the distance
+arguments, the paths after deletions and the prescribed girth, rests on
+the written proof. Neither infinite-family theorem is formalised end to end.
+
+\paragraph{Provenance.}
+OpenAI Codex generated the constructions, proof draft, code and
+formal checks under the direction of the author. Claude Fable, Claude Opus and Gemini Neon reviewed the draft. No human verification is claimed.
+
+\begin{thebibliography}{9}\small\raggedright\setlength{\itemsep}{2pt}
+\bibitem{gz} J. Goedgebeur and C.~T. Zamfirescu.
+\href{https://amc-journal.eu/index.php/amc/article/view/1044}{Improved bounds for hypohamiltonian graphs}.
+Ars Math. Contemp. 13 (2017), 235--257.
+\bibitem{grenfell} M. Grenfell.
+\href{https://hexagonmath.org/2612.03414v1}{Hypohamiltonian and hypotraceable graphs of logarithmic girth}.
+Hexagon 2612.03414v1, 2026.
+\bibitem{hog} House of Graphs.
+\href{https://houseofgraphs.org/meta-directory/hypohamiltonian}{Hypohamiltonian graphs} and
+\href{https://houseofgraphs.org/meta-directory/cubic}{cubic graph lists}.
+\bibitem{ms} E. M\'a\v cajov\'a and M. \v Skoviera.
+\href{https://doi.org/10.1007/s00373-010-0968-z}{Infinitely many hypohamiltonian cubic graphs of girth 7}.
+Graphs Combin. 27 (2011), 231--241.
+\bibitem{thomassen} C. Thomassen. Planar cubic hypohamiltonian and
+hypotraceable graphs. J. Combin. Theory Ser. B 30 (1981), 36--44.
+\end{thebibliography}
+\end{document}

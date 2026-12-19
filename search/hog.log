@@ -1,0 +1,13 @@
+data/h10.g6 cores 1 ham 0 positive 0 remaining 0 peak 0 no-obvious-obstruction 0 least-missed 22 branches 7 success 0
+data/h18.g6 cores 2 ham 0 positive 0 remaining 0 peak 0 no-obvious-obstruction 0 least-missed 21 branches 14 success 0
+data/h20.g6 cores 1 ham 0 positive 0 remaining 0 peak 0 no-obvious-obstruction 0 least-missed 26 branches 7 success 0
+data/h22.g6 cores 3 ham 0 positive 0 remaining 0 peak 0 no-obvious-obstruction 0 least-missed 11 branches 21 success 0
+data/h24.g6 cores 1 ham 0 positive 1 remaining 10 peak 10 no-obvious-obstruction 1 least-missed 0 branches 58 success 1
+data/h26.g6 cores 100 ham 0 positive 7 remaining 51 peak 13 no-obvious-obstruction 3 least-missed 0 branches 924 success 3
+data/h28.g6 cores 52 ham 0 positive 19 remaining 236 peak 16 no-obvious-obstruction 12 least-missed 0 branches 1852 success 11
+data/h30.g6 cores 202 ham 0 positive 66 remaining 990 peak 19 no-obvious-obstruction 41 least-missed 0 branches 9142 success 36
+data/h32.g6 cores 304 ham 0 positive 290 remaining 4894 peak 22 no-obvious-obstruction 167 least-missed 0 branches 52581 success 119
+data/a26.g6 cores 10 ham 0 positive 4 remaining 4 peak 1 no-obvious-obstruction 0 least-missed 16 branches 70 success 0
+data/a28.g6 cores 6 ham 0 positive 4 remaining 16 peak 4 no-obvious-obstruction 0 least-missed 16 branches 42 success 0
+data/a30.g6 cores 25 ham 0 positive 14 remaining 82 peak 8 no-obvious-obstruction 0 least-missed 8 branches 175 success 0
+data/a32.g6 cores 74 ham 0 positive 74 remaining 638 peak 11 no-obvious-obstruction 0 least-missed 6 branches 518 success 0

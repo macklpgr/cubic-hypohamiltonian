@@ -1,0 +1,9 @@
+data/f10.g6 cores 2 ham 0 positive 0 remaining 0 peak 0 no-obvious-obstruction 0 least-missed 22 branches 5 success 0
+data/f12.g6 cores 5 ham 0 positive 1 remaining 3 peak 3 no-obvious-obstruction 0 least-missed 10 branches 5 success 0
+data/f14.g6 cores 35 ham 0 positive 4 remaining 25 peak 7 no-obvious-obstruction 0 least-missed 3 branches 20 success 0
+data/f16.g6 cores 219 ham 0 positive 22 remaining 224 peak 18 no-obvious-obstruction 4 least-missed 0 branches 1992 success 0
+data/f18.g6 cores 1666 ham 0 positive 144 remaining 1884 peak 24 no-obvious-obstruction 30 least-missed 0 branches 23551 success 0
+hit 8 SsP@P?WC_G__?W?O?@??I?@??AG?BO?@g F 0-3 5-10 7-12 16-18
+data/f20.g6 cores 14498 ham 0 positive 1123 remaining 17762 peak 30 no-obvious-obstruction 248 least-missed 0 branches 294928 success 1
+hit 8 UsX@?_OA?I?c?_?_?G_@O?C_?P??CG?AO??a??CW F 0-2 7-10 12-16 20-21
+data/f22.g6 cores 148790 ham 0 positive 10589 remaining 197587 peak 33 no-obvious-obstruction 2418 least-missed 0 branches 4245065 success 1

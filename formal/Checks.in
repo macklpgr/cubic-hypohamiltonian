@@ -1,0 +1,111 @@
+import Std
+
+/- A direct adjacency-list model of the girth-eight witness. IDs 0,...,n-1.
+   The list of neighbours at every vertex has three distinct vertices, no
+   self-reference, and agrees with the lists at the other ends. -/
+namespace Eight
+set_option maxRecDepth 32000
+set_option maxHeartbeats 12000000
+
+-- DATA
+
+def vertexOK (x : Nat) : Prop :=
+  (adj x).length = 3 ∧ (adj x).Nodup ∧ x ∉ adj x ∧
+  ∀ y ∈ adj x, y < n ∧ x ∈ adj y
+
+def good (x : Nat) : Bool :=
+  decide ((adj x).length = 3) && decide (adj x |>.Nodup) && !(adj x).contains x &&
+  (adj x).all fun y => decide (y < n) && (adj y).contains x
+
+theorem simpleCubic (x : Nat) (h : x < n) : vertexOK x := by
+  have test : (List.range n).all good = true := by decide +kernel
+  have hx := List.all_eq_true.mp test x (List.mem_range.mpr h)
+  simp [good] at hx
+  exact ⟨hx.1.1.1, hx.1.1.2, hx.1.2, hx.2⟩
+
+-- A circuit returns to its initial vertex after the last listed vertex.
+def follows (start current : Nat) : List Nat → Bool
+  | [] => (adj current).contains start
+  | x::l => (adj current).contains x && follows start x l
+
+def closed : List Nat → Bool
+  | [] => false
+  | x::l => follows x x l
+
+def octagon : List Nat := [28,25,31,13,32,18,29,12]
+theorem exactEight : octagon.Nodup ∧ octagon.length = 8 ∧
+    octagon.all (· < n) = true ∧ closed octagon = true := by decide +kernel
+
+-- Every nonbacktracking path of at most six further edges after the
+-- first step avoids the root at all its remaining vertices.
+def avoids (root prev now : Nat) : Nat → Bool
+  | 0 => now != root
+  | t+1 => now != root && (adj now).all fun y =>
+    y == prev || avoids root now y t
+
+def safe (x : Nat) := (adj x).all (fun y => avoids x x y 6)
+
+inductive Returns (x : Nat) : Nat → Nat → Nat → Prop
+  | stop (p t : Nat) : Returns x p x t
+  | step {p q y t : Nat} : y ∈ adj q → y ≠ p → Returns x q y t → Returns x p q (t+1)
+
+theorem sound {x p q t} (ret : Returns x p q t) : avoids x p q t ≠ true := by
+  induction ret with
+  | stop p t => cases t <;> simp [avoids]
+  | @step p q y t e ne _ ih =>
+    intro a
+    simp [avoids] at a
+    exact ih (by simpa [ne] using a.2 y e)
+
+theorem noShorter (x : Nat) (hx : x < n) (y : Nat) (hy : y ∈ adj x) :
+    ¬ Returns x x y 6 := by
+  have test : (List.range n).all safe = true := by decide +kernel
+  exact fun r => sound r (List.all_eq_true.mp (List.all_eq_true.mp test x (List.mem_range.mpr hx)) y hy)
+
+def mask : List Nat → Nat
+  | [] => 0
+  | a::t => (2^a) ||| mask t
+
+theorem bit (x : Nat) (l : List Nat) : (mask l).testBit x = true ↔ x ∈ l := by
+  induction l with
+  | nil => simp [mask]
+  | cons a t ih => simp only [mask, Nat.testBit_or, Bool.or_eq_true, Nat.testBit_two_pow, decide_eq_true_eq, ih, List.mem_cons]; rw [eq_comm (a := a)]
+
+theorem coverPerm {s t : List Nat} (nd : t.Nodup) (len : s.length = t.length)
+    (sub : t ⊆ s) : s.Perm t := by
+  induction t generalizing s with
+  | nil => simp at len; simp [len]
+  | cons a t ih =>
+    have ha : a ∈ s := sub (by simp)
+    have he := List.perm_cons_erase ha
+    rw [he.length_eq, List.length_cons, List.length_cons] at len
+    obtain ⟨hna, hnd⟩ := List.nodup_cons.mp nd
+    refine he.trans (List.Perm.cons a (ih hnd (Nat.succ.inj len) ?_))
+    intro x hx
+    have hi := he.mem_iff.mp (sub (by exact List.mem_cons_of_mem a hx))
+    rcases List.mem_cons.mp hi with rfl | h
+    · exact False.elim (hna hx)
+    · exact h
+
+def checked (x : Nat) := closed (witness x) &&
+  ((x::witness x).length == n) && (mask (x::witness x) == (2^n - 1))
+
+-- DELETIONS
+
+theorem everyDeletion (x : Nat) (hx : x < n) :
+    ∃ cycle : List Nat, closed cycle = true ∧ cycle.Perm ((List.range n).erase x) := by
+  have ok := allChecked x hx
+  simp only [checked, Bool.and_eq_true, beq_iff_eq] at ok
+  have eq : (x::witness x).Perm (List.range n) := by
+    refine coverPerm List.nodup_range (by rw [ok.1.2, List.length_range]) ?_
+    intro i hi
+    rw [← bit, ok.2, Nat.testBit_two_pow_sub_one]
+    exact decide_eq_true (List.mem_range.mp hi)
+  refine ⟨witness x,ok.1.1,?_⟩
+  simpa using eq.erase x
+
+#print axioms simpleCubic
+#print axioms exactEight
+#print axioms noShorter
+#print axioms everyDeletion
+end Eight

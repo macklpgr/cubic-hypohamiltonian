@@ -1,0 +1,14 @@
+Lean (version 4.24.0, arm64-apple-darwin23.6.0, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Sources match q124 and the proof generator.
+'Bag.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bag.obstruction20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bag.nonHamiltonian124' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eight.simpleCubic' depends on axioms: [propext, Quot.sound]
+'Eight.exactEight' does not depend on any axioms
+'Eight.noShorter' depends on axioms: [propext, Quot.sound]
+'Eight.everyDeletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eight.sameGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eight.verified124' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eight.noClosedPermutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eight.hypohamiltonian124' depends on axioms: [propext, Classical.choice, Quot.sound]
+Verified 11 declarations across six modules.

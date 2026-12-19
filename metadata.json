@@ -1,0 +1,14 @@
+{
+  "title": "Cubic hypohamiltonian graphs of prescribed girth",
+  "author": "Mack Grenfell",
+  "date": "2026-12-19",
+  "status": "Preprint",
+  "ai_disclosure": "OpenAI Codex generated the constructions, proof draft, code and formal checks under the direction of the author. Review feedback from Claude Fable, Claude Opus and Gemini Neon was used in revision. No human verification is claimed.",
+  "verification": "The 124-vertex result is proved in a finite list model in Lean 4.24.0. The general results have written proofs with selected supporting Lean lemmas. Neither infinite-family theorem has an end-to-end formal proof.",
+  "manuscript": "output/pdf/cubic.pdf",
+  "graph": "search/q124.edges",
+  "deletion_cycles": "search/q124.cycles",
+  "projection_labels": "search/q124.labels",
+  "finite_theorem": "Eight.hypohamiltonian124",
+  "version": "v1"
+}

@@ -1,0 +1,7 @@
+1536 vertices, 2304 edges, girth 8
+All 64 marked 1-slot transitions through one period verified
+All 3136 marked 2-slot transitions through one period verified
+All 28224 marked 3-slot transitions through one period verified
+All four root-edge traversals and a separated two-cycle cover verified
+All three pairings verified
+Root-pair deletion tests {'same': 16, 'short': 752, 'long': 768}

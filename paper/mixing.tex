@@ -1,0 +1,107 @@
+\section{Routing under the girth constraint}
+We construct three disjoint universal strips in a ring, with one optional
+prescribed cycle. The order estimates depend on how few layers suffice.
+
+\paragraph{Completing a link.}
+Let $g\ge4$, $m\ge1024\cdot2^g$, and $D=3\cdot2^g$.
+In a simple subcubic graph take two disjoint sets of $m$ vertices of
+degree at most two. First insert up to two prescribed disjoint edges
+between the sets, keeping the graph simple. Call the result the base
+graph. A completion to a perfect matching between the sets is \emph{safe}
+if the graph stays simple and no cycle of length less than $g$ is
+created beyond those in the base graph. Keep prescribed pairs fixed.
+Throughout, each ball of radius $g$ has fewer than $D$ vertices.
+
+Add pairs at distance greater than $g$ until this is no longer possible.
+If unmatched vertices $a,b$ remain, at most $D$ vertices per side are unmatched.
+Choose a nonfixed matched pair $cd$, with $c$ on the side of $a$, whose two
+ends are farther than $g$ from both $a,b$. At most $2D$ pairs fail the
+distance test. Replace $cd$ by $ad,cb$. A short cycle using just one
+new edge is excluded by distance. One using both needs either an old
+path between the two distant sets $\{a,b\},\{c,d\}$, or an old path
+from $c$ to $d$ avoiding $cd$. The latter has length at least $g-1$,
+since no new short cycle used $cd$. Iteration finishes the matching.
+
+\paragraph{A conditional probability bound.}
+For a link without prescriptions take the uniform distribution on all
+such safe matchings. Given any feasible exposure of at most six pairs,
+the conditional probability of any particular further pair $ab$ of
+unexposed vertices is at most
+\[
+                (m-2D-7)^{-1}\le 1.01/m.                         \tag{1}
+\]
+Fix a safe completion containing $ab$ and the exposed pairs. Measure
+distances with this matching present. At least $m-2D-7$ unexposed
+pairs $cd$ have both ends farther than $g$ from $a,b$. Remove $ab,cd$
+and insert $ad,cb$. A cycle using just one new edge needs a path
+between the two distant sets. One using both needs such a path or a
+$c,d$ path avoiding $cd$, of length at least $g-1$ by safety of the
+old completion. The result is safe and keeps all exposed pairs.
+The new partners of $b,a$ determine $c,d$ and hence the original
+completion. Counting these distinct images proves (1) for either
+direction of exposure.
+
+\paragraph{Ordered tuples.}
+Fix $1\le k\le3$. Let $\Omega$ be the ordered $k$-tuples of distinct
+indices, $N=|\Omega|$. A tuple lists the positions of $k$ labelled paths.
+Each uniform cut gives a permutation $f_0$ or $f_1$ of $\Omega$.
+Indeed the output set determines the input set, and the actual paths
+determine the assignment of labels bijectively. The underlying set is
+unchanged for $f_0$ and translated by $1$ for $f_1$. Hence
+$\rho=f_0^{-1}f_1$ translates the set by $1$, with a possible reordering.
+Let $\pi$ be a safe random link to the next layer, acting coordinatewise.
+For any fixed $X\in\Omega$ and $T\subseteq\Omega$ of size at most $N/2$,
+\[
+         \Pr\bigl[\pi^{-1}\rho^{\pm1}\pi(X)\in T\bigr] \le 2/3.    \tag{2}
+\]
+To see this, expose $\pi(X)$. The chance that any two images are
+consecutive modulo $m$ is at most $6(1.01)/m$ by (1). Otherwise the
+$k$ entries of $\rho^{\pm1}\pi(X)$ are distinct and outside the exposed
+set. Expose their preimages in order. Incompatible assignments have
+probability zero. Otherwise each step has at most $2k-1\le5$ earlier
+exposures, so (1) bounds the probability of a given tuple by $(1.01/m)^k$.
+Now use $|T|\le m^k/2$ and add the exceptional probability.
+
+\paragraph{Growth of reachable sets.}
+Sample each new link uniformly among safe completions given the
+graph so far. The past consists of the earlier links. After a layer let $S$ be the nonempty set reachable from one particular
+ordered input by the choices so far, $s=|S|$. Across a random link and
+the next layer, the new set is $f_0\pi S\cup f_1\pi S$. Write its size
+as $s+\Delta$. Then
+\[
+ \Delta=|(\pi^{-1}\rho\pi)S\setminus S|,\qquad
+ \mathbb E[\Delta\mid\text{past}]\ge\tfrac13\min(s,N-s).
+\]
+For $s\le N/2$ sum (2) over $X\in S$ with $T=S$ and count escapes.
+For $s>N/2$ count escapes from the complement instead. A permutation
+moves the same number across a cut in each direction. With $V(s)=(N-s)/s$
+the bound $\Delta\le s$ gives
+\[
+ V(s)-V(s+\Delta)=\frac{N\Delta}{s(s+\Delta)}
+ \ge\frac{N\Delta}{2s^2},\qquad
+ \mathbb E[V(s+\Delta)\mid\text{past}]\le\tfrac56 V(s).
+\]
+These are conditional estimates for every partial construction.
+The same link serves all input tuples and all three values of $k$.
+
+Sum the potentials over those inputs. Initially the sum is at most
+$3m^6$. After $\lceil 60\ln m\rceil$ transitions its expectation is less
+than $m^{-3}$, since $60\ln(6/5)>10$. A positive term is at least
+$1/N\ge m^{-3}$. Some choice makes all terms zero. Thus a strip of
+$b=1+\lceil 60\ln m\rceil$ layers can route every ordered tuple of
+size at most three to every other of the same size while covering
+all its vertices.
+
+\paragraph{Closing the ring.}
+For $t\ge3b+3$ start with $t$ disjoint layer cycles.
+Reserve three disjoint consecutive strips of $b$ layers each and leave
+at least three consecutive layers outside them. Construct each strip as
+above. Complete the remaining links successively by the first paragraph,
+including the last link that closes the ring. This gives a ring of girth
+at least $g$. The same proof lets us first prescribe two edges of a link
+between two of the spare layers. We will only use that option when any
+cycle shorter than $g$ already present at this step is specified explicitly.
+Later links create no further short cycle. An intact run containing an
+entire universal strip is itself universal, since arbitrary fixed cuts
+and links on either side induce bijections. At most two deleted layers
+can meet at most two of the three strips.
