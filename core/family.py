@@ -1,163 +1,162 @@
-"""Construct a girth-eight certificate at any even order >=124 by the two operations in Section 2.
+"""Follow Infinite/CatalogueOrders.lean and the twenty checked deletion plans.
 
 Usage: python3 -B core/family.py 202 result202
-The destination must be a new directory. Full deletion certificates are quadratic in order.
+The destination must be new. Writing all deletion cycles takes quadratic space.
 """
-from itertools import product
-from pathlib import Path
-import sys, json
 from functools import lru_cache
-from table import A, options
+from pathlib import Path
+import json
+import sys
 
-catalog = json.loads(
-    (Path(__file__).resolve().parents[1] / "search/bags.json").read_text()
-)
-pieces = ("D0", "D1", "B0", "B1")
-trees = sorted({v for a, b, _ in A for v in (a, b)} - set(pieces))
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "Infinite"))
+from AssemblyPlans import choose, pairs, trees, wiring
+
+catalog = json.loads((ROOT / "search/bags.json").read_text())
+# Before renumbering the shell, the two neighbours of vertex 12 come
+# first, followed by the two neighbours of 20. See Infinite/Catalogue.py.
+sockets = [4, 24, 8, 16]
+removed = (12, 20)
 
 
 def pair(a, b):
-    return (a, b) if a < b else (b, a)
-
-
-class Piece:
-    def __init__(self, size, ids):
-        data = catalog[str(size)]
-        self.ports = [[ids[i] for i in row] for row in data["ports"]]
-        self.edges = {pair(ids[u], ids[v]) for u, v in data["edges"]}
-        self.side = {x: t for t, row in enumerate(self.ports) for x in row}
-        while len(self.side) < size:
-            for a, b in self.edges:
-                if a in self.side:
-                    self.side[b] = 1 - self.side[a]
-                elif b in self.side:
-                    self.side[a] = 1 - self.side[b]
-        self.routes = [
-            {pair(ids[x], ids[y]) for path in cover for x, y in zip(path, path[1:])}
-            for cover in data["routes"]
-        ]
-        self.idx = {x: i for i, x in enumerate(ids)}
-
-    def cut(self):
-        outer = set(sum(self.ports, []))
-        return min(
-            (x, y) if self.side[x] == 0 else (y, x)
-            for x, y in self.edges
-            if x not in outer and y not in outer
-        )
-
-    def covers(self, d, active):
-        if d in self.idx:
-            return [self.routes[7 + self.idx[d]]]
-        if len(active) == 4:
-            return self.routes[4:7]
-        i, j = (next(i for i, x in enumerate(row) if x in active) for row in self.ports)
-        return [self.routes[2 * i + j]]
+    return (min(a, b), max(a, b))
 
 
 @lru_cache(None)
-def selected(v, col):
-    hits = options(v) if col is None else options(None, v, col)
-    _, a, b, _ = min(hits)
-    return a + b
+def plan(label):
+    return choose(label)[:2]
 
 
-def circuit(n, edges, d):
-    neighbors = [[] for _ in range(n)]
+class Layer:
+    def __init__(self, size, offset, shell=False):
+        data = catalog[str(size)]
+        self.shell = shell
+        self.offset = offset
+        ids = [i for i in range(size) if not (shell and i in removed)]
+        self.id = {i: offset + j for j, i in enumerate(ids)}
+        self.ports = [self.id[i] for i in sum(data["ports"], [])]
+        original = data["edges"]
+        colour = {i: c for c, row in enumerate(data["ports"]) for i in row}
+        while len(colour) < size:
+            last = len(colour)
+            for a, b in original:
+                if a in colour:
+                    colour[b] = 1 - colour[a]
+                if b in colour:
+                    colour[a] = 1 - colour[b]
+            if len(colour) == last:
+                raise ValueError("disconnected piece")
+        self.colours = [colour[i] for i in ids]
+        self.edges = self.keep(original)
+        self.routes = []
+        for paths in data["routes"]:
+            route = [e for path in paths for e in zip(path, path[1:])]
+            active = [
+                i
+                for i, u in enumerate(sockets)
+                if shell and any(u in e and removed[i // 2] in e for e in route)
+            ]
+            self.routes.append((self.keep(route), active))
+
+    def keep(self, edges):
+        return {
+            pair(self.id[a], self.id[b])
+            for a, b in edges
+            if a in self.id and b in self.id
+        }
+
+
+def join(outer, inner, active):
+    return {pair(outer.id[sockets[i]], inner.ports[i]) for i in active}
+
+
+def route(layers, deletion, colour, calls):
+    edges = set()
+    for j, layer in enumerate(layers):
+        stop = layer.offset + len(layer.id)
+        if layer.offset <= deletion < stop:
+            local = list(layer.id)[deletion - layer.offset]
+            index = 7 + local
+        elif layer.shell and deletion >= stop:
+            index = 7 + removed[colour]
+        elif len(calls) == 2:
+            index = 4 if calls[0] == (0, 1) else 5
+        else:
+            a, b = calls[0]
+            index = 2 * a + b - 2
+        selected, active = layer.routes[index]
+        edges.update(selected)
+        if layer.shell:
+            edges.update(join(layer, layers[j + 1], active))
+            calls = [(0, 1), (2, 3)] if len(active) == 4 else [tuple(active)]
+    return edges
+
+
+def circuit(n, edges, deletion):
+    adj = [[] for _ in range(n)]
     for a, b in edges:
-        neighbors[a].append(b)
-        neighbors[b].append(a)
-    if any(len(row) != (0 if i == d else 2) for i, row in enumerate(neighbors)):
+        adj[a].append(b)
+        adj[b].append(a)
+    if any(len(row) != (0 if i == deletion else 2) for i, row in enumerate(adj)):
         raise ValueError("invalid degrees")
-    path = [int(d == 0)]
+    path = [int(deletion == 0)]
     prev = -1
-    while True:
+    for _ in range(n - 1):
         u = path[-1]
-        a, b = neighbors[u]
+        a, b = sorted(adj[u])
         v = b if a == prev else a
         if v == path[0]:
+            if len(path) == n - 1:
+                return path
             break
         path.append(v)
         prev = u
-    if len(path) == n - 1:
-        return path
-
-
-def base(rem):
-    labels = list(range(12))
-    kind = [(t, None) for t in trees]
-    bags = {}
-    for k, name in enumerate(pieces):
-        take = min(rem, 3)
-        rem -= take
-        size = 28 + 2 * take
-        ids = range(len(labels), len(labels) + size)
-        bag = bags[name] = Piece(size, ids)
-        labels.extend(12 + 2 * k + bag.side[x] for x in ids)
-        kind.extend((name, bag.side[x]) for x in ids)
-    outside = []
-    for a, b, sign in A:
-        if sign is None:
-            outside.append(pair(trees.index(a), trees.index(b)))
-        else:
-            # On D, match the two long pairs to the two rows. On B use the half.
-            index = int(b[2] if a[0] == "D" else b[1])
-            outside.append(pair(bags[a].ports[sign][index], trees.index(b)))
-    edges = set(outside).union(*(bag.edges for bag in bags.values()))
-    cycles = []
-    for d, key in enumerate(kind):
-        used = {e for e, bit in zip(outside, selected(*key)) if bit == "1"}
-        ends = {x for e in used for x in e}
-        choices = [p.covers(d, ends & set(p.idx)) for p in bags.values()]
-        for covers in product(*choices):
-            cover = used.union(*covers)
-            if circuit(len(labels), cover, d):
-                cycles.append(cover)
-                break
-        else:
-            raise ValueError("failed to lift deletion " + str(d))
-    return edges, labels, cycles, bags["D0"].cut()
-
-
-def grow(edges, labels, cycles, uv):
-    # Reuse the two old IDs and give fresh IDs to the other 26 inserted vertices.
-    start = len(labels)
-    bag = Piece(28, [*uv, *range(start, start + 26)])
-    oldlabels = [labels[u] for u in uv]
-    neighbors = {
-        u: sorted({v for e in edges if u in e for v in e if v not in uv}) for u in uv
-    }
-    attach = {
-        pair(u, v): pair(port, v)
-        for i, u in enumerate(uv)
-        for port, v in zip(bag.ports[i], neighbors[u])
-    }
-
-    def lift(S):
-        return {attach.get(e, e) for e in S if e != pair(*uv)}
-
-    newEdges = lift(edges) | bag.edges
-    newLabels = [
-        oldlabels[bag.side[i]] if i in bag.idx else labels[i] for i in range(start + 26)
-    ]
-    newCycles = []
-    for d in range(start + 26):
-        old = cycles[uv[bag.side[d]] if d in bag.idx else d]
-        active = {t for e in old & attach.keys() for t in attach[e] if t in bag.idx}
-        # The first four-port pairing connects the two neighbours of each old endpoint.
-        newCycles.append(lift(old) | bag.covers(d, active)[0])
-    return newEdges, newLabels, newCycles, bag.cut()
+    raise ValueError("disconnected cycle")
 
 
 def generate(n):
     if n < 124 or n % 2:
         raise ValueError("expected even n >= 124")
-    steps, rem = divmod(n - 124, 26)
-    state = base(rem // 2)
-    for _ in range(steps):
-        state = grow(*state)
-    edges, labels, cycles, _ = state
-    return sorted(edges), labels, [circuit(n, C, d) for d, C in enumerate(cycles)]
+    k, r = divmod((n - 124) // 2, 13)
+    x = 0 if r <= 9 else 3
+    y = min(r - x, 3)
+    z = min(r - x - y, 3)
+    labels = trees.copy()
+    mapped = list(range(12))
+    pieces = []
+    edges = set()
+    for j, extra in enumerate((x, y, z, r - x - y - z)):
+        layers = []
+        shells = k if j == 0 else 0
+        for w in range(shells + 1):
+            shell = w < shells
+            layer = Layer(28 if shell else 28 + 2 * extra, len(labels), shell)
+            labels.extend(pairs[j][c] for c in layer.colours)
+            edges.update(layer.edges)
+            if layers:
+                edges.update(join(layers[-1], layer, range(4)))
+            layers.append(layer)
+        mapped.extend(layers[0].ports)
+        pieces.append(layers)
+
+    def external(p):
+        return {pair(mapped[a], mapped[b]) for a, b in p}
+
+    edges.update(external(wiring))
+    cycles = []
+    for d in range(n):
+        selected, calls = plan(labels[d])
+        used = external(selected)
+        for j, layers in enumerate(pieces):
+            inside = labels[d] in pairs[j]
+            used.update(
+                route(
+                    layers, d if inside else -1, int(labels[d] == pairs[j][1]), calls[j]
+                )
+            )
+        cycles.append(circuit(n, used, d))
+    return sorted(edges), labels, cycles
 
 
 def save(n, dest):

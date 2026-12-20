@@ -3,12 +3,33 @@
   "author": "Mack Grenfell",
   "date": "2026-12-19",
   "status": "Preprint",
-  "ai_disclosure": "OpenAI Codex generated the constructions, proof draft, code and formal checks under the direction of the author. Review feedback from Claude Fable, Claude Opus and Gemini Neon was used in revision. No human verification is claimed.",
-  "verification": "The 124-vertex result is proved in a finite list model in Lean 4.24.0. The general results have written proofs with selected supporting Lean lemmas. Neither infinite-family theorem has an end-to-end formal proof.",
+  "ai_disclosure": "Mack Grenfell directed the research. OpenAI Codex generated the constructions, proofs, code and manuscript. Claude Fable, Claude Opus and Gemini Neon independently compared the original v2 manuscript with the Lean statements and proofs. The corrections and subsequent checks are documented in REVIEW.md. No human verification is claimed.",
+  "verification": "Lean 4.24.0 proves both infinite families and the explicit-order corollary end to end in a finite vertex-list model. The labelled 124-vertex witness has a separate proof. Only propext, Classical.choice and Quot.sound appear in the final axiom reports.",
   "manuscript": "output/pdf/cubic.pdf",
   "graph": "search/q124.edges",
   "deletion_cycles": "search/q124.cycles",
   "projection_labels": "search/q124.labels",
   "finite_theorem": "Eight.hypohamiltonian124",
-  "version": "v1"
+  "revision": 2,
+  "mathlib_commit": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+  "family_source": "Infinite/Main.lean",
+  "family_theorems": [
+    "Cubic.prescribed_girth",
+    "Cubic.girth_eight"
+  ],
+  "corollary": "Cubic.every_girth",
+  "replay": "README.md",
+  "assembly_lower_bound": "Written proof only. No global minimality claim.",
+  "generator_scope": "Girth eight, all even orders from 124. General routing is existential.",
+  "logs": [
+    "Infinite/audit.txt",
+    "Infinite/kernel-build.txt",
+    "formal/audit.txt",
+    "routing/audit.txt",
+    "verification.txt"
+  ],
+  "review": "REVIEW.md",
+  "reviewed_input_sha256": "796e80e7f7f2462c6db070804e7ebd6d51ae39a87e887c7bbe6e1d4e87230cff",
+  "finite_cycle_bound": "Eight.cycleLower",
+  "version": "v2"
 }

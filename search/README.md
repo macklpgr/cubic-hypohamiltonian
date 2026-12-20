@@ -20,7 +20,7 @@ deletion, simplicity, degrees, girth and the full 2-factor obstruction.
 The two cases have 36 and 83 core 2-factors, respectively.
 
 To regenerate the files, run `python3 build.py` for 180, `python3 smallbuild.py`
-for 124 and `python3 catalogue.py` for the family. These do not require
+for 124 and `python3 catalogue.py` for the four finite pieces. For a family member use `python3 -B ../core/family.py 202 result202` with a fresh destination. These do not require
 network access. The separate checker `check_bags.py` reads the catalogue
 without importing the generator.
 
@@ -100,18 +100,15 @@ distinct leaves has length at least 3 unless they have the same center.
 The latter case uses one of the long pairs in an interior bag. Thus no
 cycle has length below 8, and each bag already contains an 8-cycle.
 
-This reaches all thirteen even orders from 124 through 148. To add 26,
-replace the endpoints u,v of any internal edge avoiding the four ports
-of a bag by the 28-vertex bag, respecting the sides. The enlarged bag is
-balanced with the same four outer ports. Lift every old route covering u,v
-by a single opposite-side path when uv is used or by the two same-side
-paths when it is omitted. For deletion in the new piece, start with the
-old route deleting the corresponding endpoint and use the deletion path
-in the new piece. These operations preserve each required endpoint pairing.
-The four old neighbors are distinct by girth. Each new traversal costs
-at least 5+2 edges and needs at least one outside edge to close, or a
-second traversal. An 8-cycle occurs inside the new piece. The step can be
-iterated, always choosing another internal edge in the newly inserted bag.
+This reaches all thirteen even orders from 124 through 148. Section 2
+and [CatalogueOrders.lean](../Infinite/CatalogueOrders.lean) grow B₀
+by 26 at each step. Start B₀ with the order-28 or order-34 bag.
+Take a fresh order-28 bag, remove its internal adjacent pair 12 and 20
+and attach the old B₀ at their four neighbours. Keep the outer ports.
+Both starting bags have port distances at least five. Replacing a
+passage of at most three edges by one of at least seven preserves
+this property. An octagon survives in the outer bag. The
+[catalogue notes](../Infinite/Catalogue.md) describe the route checks.
 
 For perspective, 28 is the minimum size of such a balanced bipartite
 four-port at girth at least 8. With m vertices on each side and z edges
@@ -125,8 +122,8 @@ degree-two vertex sees at most 2+8 opposite vertices that close.
 ## Search scope and reproduction
 
 The search logs are exploratory. They give no bound outside the stated
-inputs and obstruction tests. The positive proof uses only the independent
-finite checks and the argument above. The open question and earlier cubic
+inputs and obstruction tests. The [formal proof](../Infinite/Catalogue.lean) uses the verified
+catalogue and assembly. It assumes no completeness of the search. The open question and earlier cubic
 construction appear in [Grenfell, §17](https://hexagonmath.org/pdf/2612.03414v1#page=23)
 and [Máčajová and Škoviera](https://doi.org/10.1007/s00373-010-0968-z).
 

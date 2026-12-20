@@ -9,6 +9,7 @@ Sources match q124 and the proof generator.
 'Eight.everyDeletion' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Eight.sameGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Eight.verified124' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eight.cycleLower' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Eight.noClosedPermutation' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Eight.hypohamiltonian124' depends on axioms: [propext, Classical.choice, Quot.sound]
-Verified 11 declarations across six modules.
+Verified 12 declarations across six modules.

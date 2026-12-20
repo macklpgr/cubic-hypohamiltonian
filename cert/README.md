@@ -27,7 +27,7 @@ A Hamiltonian cycle must leave each bag. Summing degrees over each side of a bag
 
 ## Lean scope
 
-For the full theorem including the cycle-to-selection argument in `Bridge.lean`, see the [finite replay instructions](../formal/README.md). The three modules below prove the obstruction.
+For the full theorem including both the cycle-to-selection argument and the conversion of the return bound to a minimum cycle length in `Bridge.lean`, see the [finite replay instructions](../formal/README.md). The three modules below prove the obstruction.
 
 Lean 4.24.0, standard library only. Run these commands in this directory.
 

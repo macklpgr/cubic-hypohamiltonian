@@ -1,0 +1,14 @@
+{
+  "title": "Cubic hypohamiltonian graphs of prescribed girth",
+  "status": "Lean supplement to preprint v2",
+  "date": "2026-12-19",
+  "research_direction": "Mack Grenfell",
+  "ai_disclosure": "OpenAI Codex generated the formalisation and replay tooling. No human verification is claimed.",
+  "lean": "4.24.0",
+  "mathlib_revision": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+  "entry_point": "Main.lean",
+  "theorems": ["Cubic.prescribed_girth", "Cubic.girth_eight"],
+  "corollary": "Cubic.every_girth",
+  "model": "Finite vertex and edge lists. Simple cycles are closed orders of distinct vertices. Hamiltonian cycles permute the required vertex list.",
+  "allowed_axioms": ["propext", "Classical.choice", "Quot.sound"]
+}

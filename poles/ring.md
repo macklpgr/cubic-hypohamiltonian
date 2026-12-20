@@ -1,4 +1,6 @@
-# Routing in a ring of even cycles
+# Finite routing experiment
+
+This file records the test performed by [ring.py](ring.py). It uses a marked slot and three available strips. The general proof in [Sections 3–5](../output/pdf/cubic.pdf) fixes the root layer in advance and uses two universal strips outside it. It prescribes all labels of each tuple. The two versions also differ by which way they cut the final damaged layer. For the formal argument see [RingCaps.lean](../Infinite/RingCaps.lean) and [RingFlex.lean](../Infinite/RingFlex.lean).
 
 Let each layer have the cycle $L_i,R_i,L_{i+1},\ldots$ (indices modulo $m\ge 5$) and match each $L_i$ to an $R$ in the following layer. An incoming slot is an $R$, an outgoing slot an $L$. For a given set of incoming slots, omit from the cycle either the edges $R_iL_i$ at all selected slots or the edges $R_iL_{i+1}$ at all of them. These **uniform cuts** give a covering by disjoint paths from incoming to outgoing slots. The output index set is the input index set or its translate by 1. The bijection given by the paths can differ from the bijection of index sets.
 

@@ -79,7 +79,7 @@ def check(n, record):
         "port distance",
     )
     require(matrix[0][2] >= 4 and matrix[1][3] >= 4, "same-center contacts")
-    if n == 28:
+    if n != 30:
         require(
             all(i == j or matrix[i][j] >= 5 for i in range(4) for j in range(4)),
             "growth distances",
@@ -103,7 +103,7 @@ def check(n, record):
                 require(i == 0 or v in adj[path[i - 1]], "missing edge")
                 used.add(v)
         require(used == vertices - {t - 7}, "coverage")
-    print(f"B{n}: {len(demands)} covers checked, girth 8, distances {matrix}")
+    print(f"P{n}: {len(demands)} covers checked, girth 8, distances {matrix}")
 
 
 def assembled(bags, sizes):
@@ -112,6 +112,17 @@ def assembled(bags, sizes):
         for line in (HERE / "q124.core").read_text().splitlines()
     ]
     match = [(1, 6), (3, 8), (10, 11), (14, 19)]
+    # Neighbour labels in Figure 1, in port order within each colour.
+    at = {
+        1: (5, 16),
+        6: (7, 18),  # B0
+        3: (0, 7),
+        8: (5, 9),  # D0
+        10: (0, 15),
+        11: (12, 9),  # B1
+        14: (16, 15),
+        19: (12, 18),  # D1
+    }
     ordinary = sorted(set(range(20)) - {x for p in match for x in p})
     adj = graph(20, core)
     out = []
@@ -121,8 +132,8 @@ def assembled(bags, sizes):
         bag = bags[n]
         out.extend((off + i, off + j) for i, j in bag["edges"])
         for x, y, ports in [(u, v, bag["ports"][0]), (v, u, bag["ports"][1])]:
-            # The ordered long pairs must share a center in each interior bag.
-            neighbors = sorted(adj[x] - {y}, reverse=x == 19)
+            neighbors = at[x]
+            require(set(neighbors) == adj[x] - {y}, "port labels")
             for j, k in zip(neighbors, ports):
                 attach[x, j] = off + k
         off += n

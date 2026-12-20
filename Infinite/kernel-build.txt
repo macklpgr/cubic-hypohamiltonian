@@ -1,0 +1,157 @@
+Lean (version 4.24.0, arm64-apple-darwin23.6.0, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Checked all five catalogue sources.
+Regenerated Seed20.lean byte for byte.
+Regenerated AssemblyPlans.lean byte for byte.
+Checked Base.lean
+Checked AssemblyCore.lean
+Checked AssemblyDegree.lean
+Checked AssemblyShort.lean
+'Cubic.Assembly.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked AssemblyGirth.lean
+'Cubic.Assembly.girth' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked AssemblyPlanDef.lean
+Checked AssemblyPlans.lean
+Checked AssemblyDeletion.lean
+'Cubic.Assembly.deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked Projection.lean
+'Bag.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked Seed20.lean
+'Bag.obstruction20' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked AssemblyLabels.lean
+Checked AssemblyObstruction.lean
+'Cubic.Assembly.nonham' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked Assembly.lean
+'Cubic.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked CatalogueBound.lean
+Checked CatalogueWalk.lean
+Checked CataloguePlug.lean
+Checked CatalogueSafety.lean
+Checked CatalogueCompose.lean
+Checked Catalogue26.lean
+Checked Catalogue28.lean
+Checked Catalogue30.lean
+Checked Catalogue32.lean
+Checked Catalogue34.lean
+Checked CatalogueOrders.lean
+'CGCat.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CGCat.instantiate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked Catalogue.lean
+'Cubic.everyEvenEight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked RingDefs.lean
+Checked RingContract.lean
+Checked RingPiece.lean
+Checked RingRuns.lean
+Checked Switch.lean
+'CubicSwitch.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicSwitch.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicSwitch.ofBalls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicSwitch.oneInverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicSwitch.decimal' depends on axioms: [propext, Quot.sound]
+Checked Tuple.lean
+'CubicSwitch.exceptional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicSwitch.preimages' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicSwitch.good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicSwitch.tuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicSwitch.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicSwitch.bothSigns' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked Potential.lean
+'Cubic.contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic.rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic.increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic.mix_of_tuples' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked Bridge.lean
+'Cubic.route' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked Strips.lean
+Checked SafeCore.lean
+Checked LeadContracts.lean
+Checked SafeMatching.lean
+Checked SafeBall.lean
+Checked SafeAvoid.lean
+Checked SafeExchange.lean
+Checked SafeExtend.lean
+Checked Safe.lean
+Checked SafePrescribed.lean
+Checked SafeFirst.lean
+Checked RingStrip.lean
+Checked RingNet.lean
+Checked RingCalc.lean
+Checked RingSlots.lean
+Checked RingDamage.lean
+Checked RingClose.lean
+Checked RingLong.lean
+Checked RingFour.lean
+Checked RingCaps.lean
+Checked RingChoose.lean
+Checked RingShort.lean
+Checked RingDeletion.lean
+'CubicRing.deletions' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked RingBoundary.lean
+Checked RingRoot.lean
+Checked RingCover.lean
+Checked RingIntact.lean
+'CubicRing.intact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicRing.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicRing.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked RingSplit.lean
+Checked RingVertex.lean
+Checked RingDegree.lean
+Checked CutsAction.lean
+Checked Cuts.lean
+Checked BuildRing.lean
+Checked PlantCycle.lean
+Checked PlantSafety.lean
+Checked PlantArc.lean
+'CubicRing.plantOct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicRing.plantArc' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked Plant.lean
+'CubicRing.plant' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked RingValid.lean
+'CubicRing.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicRing.splitPiece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicRing.pieceLength' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked RingBound.lean
+'CubicRing.ringBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked LeadRemoval.lean
+'CubicRing.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked RingFlex.lean
+'CubicRing.flexible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicRing.goodRing' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked RingSharp.lean
+'CubicRing.sharpEven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicRing.sharpOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked FinishRing.lean
+'CubicRing.large_piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked RungCore.lean
+Checked RungTransfer.lean
+Checked RungFlex.lean
+'Cubic.Rung.flexible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked RungBound.lean
+Checked Rung.lean
+'Cubic.rung' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked Orders.lean
+'CubicOrders.parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked LargeOrders.lean
+'Cubic.general_of_pieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked Families.lean
+'Cubic.everyEvenEight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic.prescribed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked ConventionalDefs.lean
+Checked ConventionalPath.lean
+Checked Conventional.lean
+'Cubic.ExistsGraph.conventional' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked Main.lean
+Cubic.prescribed_girth (n g : ℕ) (hn : 2 ^ 64 ≤ n) (he : Even n) (lo : 4 ≤ g) (hi : ↑g ≤ lg ↑n - lg (lg ↑n) - 24) :
+  ConventionalGraph n g
+Cubic.girth_eight (n : ℕ) (he : Even n) (hn : 124 ≤ n) : ConventionalGraph n 8
+Cubic.every_girth (g : ℕ) (lo : 4 ≤ g) : ConventionalGraph (2 ^ (2 * (g + 32))) g
+'Cubic.prescribed_girth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic.girth_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic.every_girth' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay covered 2266 local declarations across 88 modules.
+The source modules contain 1737 theorem declarations including auxiliary results.
+Cubic.girth_eight #[propext, Quot.sound, Classical.choice]
+Cubic.prescribed_girth #[propext, Classical.choice, Quot.sound]
+Cubic.every_girth #[propext, Classical.choice, Quot.sound]

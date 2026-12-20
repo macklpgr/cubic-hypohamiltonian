@@ -1,4 +1,4 @@
-"""Private prior-art check. u_i = i and v_i = n + i."""
+"""Prior-art check. u_i = i and v_i = n + i."""
 cycles = {
     19: [
         0,

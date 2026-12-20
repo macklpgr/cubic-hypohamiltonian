@@ -151,6 +151,51 @@ theorem noClosedPermutation : ¬ ∃ l, closed l = true ∧ l.Perm (List.range n
       exact ne ((monoColor p f same u (hp.mem_iff.mpr hu)).trans
         (monoColor p f same v (hp.mem_iff.mpr hv)).symm)
 
+/-- Follow the tail of a simple cycle, including the closing step.
+The previous vertex may be the root only when a further vertex remains. -/
+private theorem returnTail (x p q : Nat) (ys : List Nat) (budget : Nat)
+    (path : follows x q ys = true) (nd : (q :: ys).Nodup)
+    (fresh : x ∉ q :: ys) (back : p ∉ ys) (last : ys = [] → x ≠ p)
+    (room : ys.length + 1 ≤ budget) : Returns x p q budget := by
+  induction ys generalizing p q budget with
+  | nil =>
+    have edge : x ∈ adj q := by simpa [follows] using path
+    cases budget with
+    | zero => simp at room
+    | succ k => exact .step edge (last rfl) (.stop q k)
+  | cons y ys ih =>
+    have head : y ∈ adj q ∧ follows x y ys = true := by simpa [follows] using path
+    have nx : x ≠ q := fun h => fresh (List.mem_cons.mpr (.inl h))
+    have tail : x ∉ y :: ys := fun h => fresh (List.mem_cons.mpr (.inr h))
+    have ny : y ≠ p := fun h => back (List.mem_cons.mpr (.inl h.symm))
+    obtain ⟨nq,nd'⟩ := List.nodup_cons.mp nd
+    cases budget with
+    | zero => omega
+    | succ k =>
+      apply Returns.step head.1 ny
+      exact ih q y k head.2 nd' tail (fun h => nq (List.mem_cons.mpr (.inr h)))
+        (fun _ => nx) (by simp only [List.length_cons] at room; omega)
+
+/-- A closed list of at least three distinct vertices cannot have length
+less than eight. Its first edge would leave at most six steps to return. -/
+theorem cycleLower (c : List Nat) (nd : c.Nodup) (len : 3 ≤ c.length)
+    (inside : c.all (· < n) = true) (cycle : closed c = true) : 8 ≤ c.length := by
+  match c with
+  | [] => simp at len
+  | [_] => simp at len
+  | x :: y :: ys =>
+    have hx : x < n := of_decide_eq_true (List.all_eq_true.mp inside x (List.mem_cons_self ..))
+    have start : y ∈ adj x ∧ follows x y ys = true := by simpa [closed,follows] using cycle
+    obtain ⟨fresh,tail⟩ := List.nodup_cons.mp nd
+    apply Nat.le_of_not_gt
+    intro small
+    apply noShorter x hx y start.1
+    simp only [List.length_cons] at len small
+    exact returnTail x x y ys 6 start.2 tail fresh
+      (fun h => fresh (List.mem_cons.mpr (.inr h))) (by intro h; subst ys; simp at len) (by omega)
+
+#print axioms cycleLower
+
 /-- A cubic hypohamiltonian graph on 124 vertices of girth exactly eight.
     The same closed-permutation model is used before and after deletion. -/
 theorem hypohamiltonian124 :
@@ -159,9 +204,11 @@ theorem hypohamiltonian124 :
     (octagon.Nodup ∧ octagon.length = 8 ∧ octagon.all (· < n) = true ∧
       closed octagon = true) ∧
     (∀ x, x < n → ∀ y ∈ adj x, ¬ Returns x x y 6) ∧
+    (∀ c : List Nat, c.Nodup → 3 ≤ c.length → c.all (· < n) = true →
+      closed c = true → 8 ≤ c.length) ∧
     (¬ ∃ l, closed l = true ∧ l.Perm (List.range n)) ∧
     (∀ x, x < n → ∃ l, closed l = true ∧ l.Perm ((List.range n).erase x)) :=
-  ⟨rfl, simpleCubic, exactEight, noShorter, noClosedPermutation, everyDeletion⟩
+  ⟨rfl, simpleCubic, exactEight, noShorter, cycleLower, noClosedPermutation, everyDeletion⟩
 
 #print axioms noClosedPermutation
 #print axioms hypohamiltonian124

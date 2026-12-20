@@ -1,0 +1,5 @@
+Kernel replay covered 2266 local declarations across 88 modules.
+The source modules contain 1737 theorem declarations including auxiliary results.
+Cubic.girth_eight #[propext, Quot.sound, Classical.choice]
+Cubic.prescribed_girth #[propext, Classical.choice, Quot.sound]
+Cubic.every_girth #[propext, Classical.choice, Quot.sound]

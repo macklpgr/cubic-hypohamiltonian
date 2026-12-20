@@ -97,10 +97,10 @@ def main():
     )
     actual = set(lines("q124.edges"))
     labels = [x for (x,) in lines("q124.labels")]
-    D = [(8, 3), (14, 19)]
+    D = [(3, 8), (14, 19)]
     B = [(1, 6), (10, 11)]
     inside = set()
-    for i, (u, v) in enumerate((B[0], D[0][::-1], B[1], D[1])):
+    for i, (u, v) in enumerate((B[0], D[0], B[1], D[1])):
         base = 12 + 28 * i
         check(labels[base : base + 28] == [v] * 14 + [u] * 14, "colours")
         inside.update((x + base, y + base) for x, y in E)
@@ -114,7 +114,8 @@ def main():
         for k, w in enumerate(leaves):
             r, c = divmod(k, 2)
             expected += [
-                edge(w, t) for t in (centres[r], D[h][r ^ c], B[c][r ^ (h * c)])
+                edge(w, t)
+                for t in (centres[r], D[h][r ^ c ^ (1 - h)], B[c][r ^ (h * c)])
             ]
     check(sorted(expected) == sorted(projected), "attachment pattern")
     print(
