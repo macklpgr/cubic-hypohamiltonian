@@ -1,6 +1,8 @@
 # Cubic hypohamiltonian graphs of prescribed girth
 
-Mack Grenfell · Version 2 · [Paper](output/pdf/cubic.pdf) · [Release files](https://github.com/macklpgr/cubic-hypohamiltonian/releases/tag/v2) · [First preprint](https://hexagonmath.org/2612.04422v1)
+[Finite supplement for girths 9 to 12](catalogue/) · 21 pieces and 214 replayed graphs, including a 508-vertex girth-twelve example. The minimality argument applies to the four-piece assembly alone.
+
+Mack Grenfell · Version 2 · [Paper](output/pdf/cubic.pdf) · [Release files](https://github.com/macklpgr/cubic-hypohamiltonian/releases/tag/v2) · [First preprint](https://hexagonmath.org/2612.04422v1) · [Version 2](https://hexagonmath.org/2612.04422v2)
 
 A hypohamiltonian graph has no cycle that visits every vertex exactly once. Delete any one vertex and such a cycle exists. We construct examples with three edges at every vertex and a prescribed shortest cycle length.
 

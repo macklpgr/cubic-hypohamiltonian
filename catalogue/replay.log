@@ -1,0 +1,219 @@
+Checked 21 pieces and 3043 path covers.
+girth 9 earlier [] base interval 284 through 348 step 66
+girth 10 earlier [] base interval 284 through 348 step 66
+girth 11 earlier [546, 548, 550, 582, 584, 586, 588, 590, 592] base interval 600 through 720 step 122
+girth 12 earlier [508, 510, 512, 544, 546, 548, 550, 552, 554] base interval 562 through 682 step 122
+g=9 n=284 deletions=284 steps=0 cycle=[4, 70, 71, 15, 14, 13, 12, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=9 n=286 deletions=286 steps=0 cycle=[4, 70, 71, 15, 14, 13, 12, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=9 n=288 deletions=288 steps=0 cycle=[4, 70, 71, 15, 14, 13, 12, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=9 n=290 deletions=290 steps=0 cycle=[4, 70, 71, 15, 14, 13, 12, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=9 n=292 deletions=292 steps=0 cycle=[4, 70, 71, 15, 14, 13, 12, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=9 n=294 deletions=294 steps=0 cycle=[4, 70, 71, 15, 14, 13, 12, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=9 n=296 deletions=296 steps=0 cycle=[4, 70, 71, 15, 14, 13, 12, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=9 n=298 deletions=298 steps=0 cycle=[4, 70, 71, 15, 14, 13, 12, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=9 n=300 deletions=300 steps=0 cycle=[4, 70, 71, 15, 14, 13, 12, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=9 n=302 deletions=302 steps=0 cycle=[4, 70, 71, 15, 14, 13, 12, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=9 n=304 deletions=304 steps=0 cycle=[4, 70, 71, 15, 14, 13, 12, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=9 n=306 deletions=306 steps=0 cycle=[4, 70, 71, 15, 14, 13, 12, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=9 n=308 deletions=308 steps=0 cycle=[4, 70, 71, 15, 14, 13, 12, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=9 n=310 deletions=310 steps=0 cycle=[4, 70, 71, 15, 14, 13, 12, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=9 n=312 deletions=312 steps=0 cycle=[4, 70, 71, 15, 14, 13, 12, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=9 n=314 deletions=314 steps=0 cycle=[4, 70, 71, 15, 14, 13, 12, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=9 n=316 deletions=316 steps=0 cycle=[4, 70, 71, 15, 14, 13, 12, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=9 n=318 deletions=318 steps=0 cycle=[4, 70, 71, 15, 14, 13, 12, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=9 n=320 deletions=320 steps=0 cycle=[4, 70, 71, 15, 14, 13, 12, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=9 n=322 deletions=322 steps=0 cycle=[4, 70, 71, 15, 14, 13, 12, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=9 n=324 deletions=324 steps=0 cycle=[4, 70, 71, 15, 14, 13, 12, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=9 n=326 deletions=326 steps=0 cycle=[4, 70, 71, 15, 14, 13, 12, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=9 n=328 deletions=328 steps=0 cycle=[4, 70, 71, 15, 14, 13, 12, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=9 n=330 deletions=330 steps=0 cycle=[4, 70, 71, 15, 14, 13, 12, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=9 n=332 deletions=332 steps=0 cycle=[4, 70, 71, 15, 14, 13, 12, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=9 n=334 deletions=334 steps=0 cycle=[4, 70, 71, 15, 14, 13, 12, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=9 n=336 deletions=336 steps=0 cycle=[4, 70, 71, 15, 14, 13, 12, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=9 n=338 deletions=338 steps=0 cycle=[4, 70, 71, 15, 14, 13, 12, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=9 n=340 deletions=340 steps=0 cycle=[4, 70, 71, 15, 14, 13, 12, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=9 n=342 deletions=342 steps=0 cycle=[4, 70, 71, 15, 14, 13, 12, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=9 n=344 deletions=344 steps=0 cycle=[4, 70, 71, 15, 14, 13, 12, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=9 n=346 deletions=346 steps=0 cycle=[4, 70, 71, 15, 14, 13, 12, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=9 n=348 deletions=348 steps=0 cycle=[4, 70, 71, 15, 14, 13, 12, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=9 n=350 deletions=350 steps=1 cycle=[4, 70, 71, 15, 14, 13, 12, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=9 n=484 deletions=484 steps=3 cycle=[4, 70, 71, 15, 14, 13, 12, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=10 n=284 deletions=284 steps=0 cycle=[13, 62, 61, 24, 23, 36, 37, 38, 39, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=10 n=286 deletions=286 steps=0 cycle=[3, 10, 99, 100, 119, 118, 117, 80, 8, 2] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=10 n=288 deletions=288 steps=0 cycle=[3, 10, 99, 100, 119, 118, 117, 80, 8, 2] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=10 n=290 deletions=290 steps=0 cycle=[3, 10, 99, 100, 119, 118, 117, 80, 8, 2] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=10 n=292 deletions=292 steps=0 cycle=[13, 62, 61, 24, 23, 36, 37, 38, 39, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=10 n=294 deletions=294 steps=0 cycle=[13, 62, 61, 24, 23, 36, 37, 38, 39, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=10 n=296 deletions=296 steps=0 cycle=[13, 62, 61, 24, 23, 36, 37, 38, 39, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=10 n=298 deletions=298 steps=0 cycle=[13, 62, 61, 24, 23, 36, 37, 38, 39, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=10 n=300 deletions=300 steps=0 cycle=[13, 62, 61, 24, 23, 36, 37, 38, 39, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=10 n=302 deletions=302 steps=0 cycle=[13, 62, 61, 24, 23, 36, 37, 38, 39, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=10 n=304 deletions=304 steps=0 cycle=[13, 62, 61, 24, 23, 36, 37, 38, 39, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=10 n=306 deletions=306 steps=0 cycle=[13, 62, 61, 24, 23, 36, 37, 38, 39, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=10 n=308 deletions=308 steps=0 cycle=[13, 62, 61, 24, 23, 36, 37, 38, 39, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=10 n=310 deletions=310 steps=0 cycle=[13, 62, 61, 24, 23, 36, 37, 38, 39, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=10 n=312 deletions=312 steps=0 cycle=[13, 62, 61, 24, 23, 36, 37, 38, 39, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=10 n=314 deletions=314 steps=0 cycle=[13, 62, 61, 24, 23, 36, 37, 38, 39, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=10 n=316 deletions=316 steps=0 cycle=[13, 62, 61, 24, 23, 36, 37, 38, 39, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=10 n=318 deletions=318 steps=0 cycle=[13, 62, 61, 24, 23, 36, 37, 38, 39, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=10 n=320 deletions=320 steps=0 cycle=[13, 62, 61, 24, 23, 36, 37, 38, 39, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=10 n=322 deletions=322 steps=0 cycle=[13, 62, 61, 24, 23, 36, 37, 38, 39, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=10 n=324 deletions=324 steps=0 cycle=[13, 62, 61, 24, 23, 36, 37, 38, 39, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=10 n=326 deletions=326 steps=0 cycle=[13, 62, 61, 24, 23, 36, 37, 38, 39, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=10 n=328 deletions=328 steps=0 cycle=[13, 62, 61, 24, 23, 36, 37, 38, 39, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=10 n=330 deletions=330 steps=0 cycle=[13, 62, 61, 24, 23, 36, 37, 38, 39, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=10 n=332 deletions=332 steps=0 cycle=[13, 62, 61, 24, 23, 36, 37, 38, 39, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=10 n=334 deletions=334 steps=0 cycle=[13, 62, 61, 24, 23, 36, 37, 38, 39, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=10 n=336 deletions=336 steps=0 cycle=[13, 62, 61, 24, 23, 36, 37, 38, 39, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=10 n=338 deletions=338 steps=0 cycle=[13, 62, 61, 24, 23, 36, 37, 38, 39, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=10 n=340 deletions=340 steps=0 cycle=[13, 62, 61, 24, 23, 36, 37, 38, 39, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=10 n=342 deletions=342 steps=0 cycle=[13, 62, 61, 24, 23, 36, 37, 38, 39, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=10 n=344 deletions=344 steps=0 cycle=[13, 62, 61, 24, 23, 36, 37, 38, 39, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=10 n=346 deletions=346 steps=0 cycle=[13, 62, 61, 24, 23, 36, 37, 38, 39, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=10 n=348 deletions=348 steps=0 cycle=[13, 62, 61, 24, 23, 36, 37, 38, 39, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=10 n=350 deletions=350 steps=1 cycle=[13, 62, 61, 24, 23, 36, 37, 38, 39, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=10 n=484 deletions=484 steps=3 cycle=[3, 10, 99, 100, 119, 118, 117, 80, 8, 2] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=546 deletions=546 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=548 deletions=548 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=550 deletions=550 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=582 deletions=582 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=584 deletions=584 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=586 deletions=586 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=588 deletions=588 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=590 deletions=590 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=592 deletions=592 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=600 deletions=600 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=602 deletions=602 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=604 deletions=604 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=606 deletions=606 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=608 deletions=608 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=610 deletions=610 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=612 deletions=612 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=614 deletions=614 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=616 deletions=616 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=618 deletions=618 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=620 deletions=620 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=622 deletions=622 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=624 deletions=624 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=626 deletions=626 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=628 deletions=628 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=630 deletions=630 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=632 deletions=632 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=634 deletions=634 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=636 deletions=636 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=638 deletions=638 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=640 deletions=640 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=642 deletions=642 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=644 deletions=644 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=646 deletions=646 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=648 deletions=648 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=650 deletions=650 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=652 deletions=652 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=654 deletions=654 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=656 deletions=656 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=658 deletions=658 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=660 deletions=660 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=662 deletions=662 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=664 deletions=664 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=666 deletions=666 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=668 deletions=668 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=670 deletions=670 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=672 deletions=672 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=674 deletions=674 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=676 deletions=676 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=678 deletions=678 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=680 deletions=680 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=682 deletions=682 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=684 deletions=684 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=686 deletions=686 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=688 deletions=688 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=690 deletions=690 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=692 deletions=692 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=694 deletions=694 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=696 deletions=696 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=698 deletions=698 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=700 deletions=700 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=702 deletions=702 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=704 deletions=704 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=706 deletions=706 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=708 deletions=708 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=710 deletions=710 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=712 deletions=712 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=714 deletions=714 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=716 deletions=716 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=718 deletions=718 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=720 deletions=720 steps=0 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=722 deletions=722 steps=1 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=11 n=968 deletions=968 steps=3 cycle=[4, 12, 23, 24, 35, 34, 33, 32, 31, 5, 0] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=508 deletions=508 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=510 deletions=510 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=512 deletions=512 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=544 deletions=544 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=546 deletions=546 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=548 deletions=548 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=550 deletions=550 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=552 deletions=552 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=554 deletions=554 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=562 deletions=562 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=564 deletions=564 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=566 deletions=566 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=568 deletions=568 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=570 deletions=570 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=572 deletions=572 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=574 deletions=574 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=576 deletions=576 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=578 deletions=578 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=580 deletions=580 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=582 deletions=582 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=584 deletions=584 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=586 deletions=586 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=588 deletions=588 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=590 deletions=590 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=592 deletions=592 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=594 deletions=594 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=596 deletions=596 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=598 deletions=598 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=600 deletions=600 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=602 deletions=602 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=604 deletions=604 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=606 deletions=606 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=608 deletions=608 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=610 deletions=610 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=612 deletions=612 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=614 deletions=614 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=616 deletions=616 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=618 deletions=618 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=620 deletions=620 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=622 deletions=622 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=624 deletions=624 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=626 deletions=626 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=628 deletions=628 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=630 deletions=630 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=632 deletions=632 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=634 deletions=634 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=636 deletions=636 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=638 deletions=638 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=640 deletions=640 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=642 deletions=642 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=644 deletions=644 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=646 deletions=646 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=648 deletions=648 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=650 deletions=650 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=652 deletions=652 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=654 deletions=654 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=656 deletions=656 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=658 deletions=658 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=660 deletions=660 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=662 deletions=662 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=664 deletions=664 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=666 deletions=666 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=668 deletions=668 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=670 deletions=670 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=672 deletions=672 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=674 deletions=674 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=676 deletions=676 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=678 deletions=678 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=680 deletions=680 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=682 deletions=682 steps=0 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=684 deletions=684 steps=1 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
+g=12 n=930 deletions=930 steps=3 cycle=[13, 80, 79, 22, 21, 42, 43, 112, 113, 124, 125, 12] 36 seed 2-factors on 20 vertices, 4 expanded edges
